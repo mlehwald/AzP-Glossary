@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Glossary</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0 24px;
+    background: #ffffff;
+    color: #222222;
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px 0 10px 0;
+}
+
+.header-logo {
+    width: 54px;
+    height: 54px;
+    object-fit: contain;
+    display: block;
+}
+
+.header-title {
+    font-size: 24px;
+    font-weight: 600;
+    color: #003781;
+}
+
+/* Alphabet nav */
+.alpha-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 20px 0;
+}
+
+.alpha-nav a {
+    padding: 6px 10px;
+    border-radius: 6px;
+    background: #dfeff2;
+    font-size: 20px;
+	font-weight: bold;
+    color: #003781;
+    text-decoration: none;
+}
+
+.alpha-nav a.inactive {
+    pointer-events: none;
+    opacity: 0.4;
+}
+
+/* Sections */
+.glossary-section {
+    margin-top: 40px;
+    overflow: visible;
+}
+
+.glossary-letter {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 14px;
+    color: #003781;
+}
+
+/* Pills */
+.pill-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    position: relative;
+    overflow: visible;
+}
+
+.pill {
+    position: relative;
+    padding: 8px 16px;
+    background: #ffffff;
+    border-radius: 20px;
+    border: 1px solid #d0d5dd;
+    font-size: 14px;
+    cursor: pointer;
+    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease, background-color .25s ease;
+    z-index: 1;
+    overflow: visible;
+}
+
+/* Hover animation */
+.pill:hover {
+    transform: translateY(-3px);
+    border-color: #003781;
+    background-color: #f8fbff;
+    box-shadow: 0 8px 20px rgba(0,55,129,.25);
+    z-index: 10000;
+}
+
+/* Tooltip - opens to the right and slightly down */
+.tooltip {
+    position: absolute;
+
+    /* Pushes popup to the right of the glossary term */
+    left: calc(100% + 14px);
+
+    /* Moves popup slightly down so it does not cover the title word */
+    top: 8px;
+
+    width: 340px;
+
+    /* Hover popup box color */
+    background: #dfeff2;
+
+    color: #222222;
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid #c9dfe5;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+    font-size: 13px;
+    line-height: 1.45;
+    text-align: left;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transform: translateX(8px);
+    transition: opacity .25s ease, transform .25s ease, visibility .25s ease;
+
+    /* Keeps popup in front of other glossary text */
+    z-index: 10001;
+}
+
+/* Show tooltip on hover */
+.pill:hover .tooltip {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <img class="header-logo" src="https://i.ibb.co/pjMkc3sF/logo-image-allianz-travel.jpg" alt="Allianz">
+  <div class="header-title">Glossary</div>
+</div>
+
+<div class="alpha-nav">
+  <a href="#A">A</a>
+  <a href="#B">B</a>
+  <a href="#C">C</a>
+  <a class="inactive">D</a>
+  <a class="inactive">E</a>
+  <a class="inactive">F</a>
+  <a class="inactive">G</a>
+  <a class="inactive">H</a>
+  <a class="inactive">I</a>
+  <a class="inactive">J</a>
+  <a class="inactive">K</a>
+  <a class="inactive">L</a>
+  <a class="inactive">M</a>
+  <a class="inactive">N</a>
+  <a class="inactive">O</a>
+  <a class="inactive">P</a>
+  <a class="inactive">Q</a>
+  <a class="inactive">R</a>
+  <a class="inactive">S</a>
+  <a class="inactive">T</a>
+  <a class="inactive">U</a>
+  <a class="inactive">V</a>
+  <a class="inactive">W</a>
+  <a class="inactive">X</a>
+  <a class="inactive">Y</a>
+  <a class="inactive">Z</a>
+</div>
+
+<!-- ================== A ================== -->
+<div id="A" class="glossary-section">
+<div class="glossary-letter">A</div>
+<div class="pill-container">
+
+<div class="pill">ATI.com<div class="tooltip">Allianztravelinsurance.com</div></div>
+<div class="pill">-ation<div class="tooltip">Indicates a process. E.g. inflammation</div></div>
+<div class="pill">AU<div class="tooltip">Australia</div></div>
+<div class="pill">AUPE<div class="tooltip">Alberta Union of Provincial Employees</div></div>
+<div class="pill">AUTH<div class="tooltip">Authorize</div></div>
+<div class="pill">AWC<div class="tooltip">Allianz Worldwide Care</div></div>
+<div class="pill">AWP<div class="tooltip">Allianz Partners</div></div>
+<div class="pill">AWP<div class="tooltip">Allianz Worldwide Partners</div></div>
+<div class="pill">AZGA<div class="tooltip">Allianz Global Assistance</div></div>
+<div class="pill">AZGAC<div class="tooltip">Allianz Global Assistance Canada</div></div>
+<div class="pill">AZP<div class="tooltip">Allianz Partners</div></div>
+<div class="pill">AzP (AU)<div class="tooltip">Allianz Partners</div></div>
+<div class="pill">AzP UK<div class="tooltip">Allianz Partners UK</div></div>
+
+</div>
+</div>
+
+<!-- ================== B ================== -->
+<div id="B" class="glossary-section">
+<div class="glossary-letter">B</div>
+<div class="pill-container">
+
+<div class="pill">B2C<div class="tooltip">Business to Consumer</div></div>
+<div class="pill">BA<div class="tooltip">Blocked Artery</div></div>
+<div class="pill">BAGDEL<div class="tooltip">Baggage Delay</div></div>
+<div class="pill">BAGG<div class="tooltip">Baggage</div></div>
+<div class="pill">BAR<div class="tooltip">Benefit Admin Request</div></div>
+<div class="pill">Bareboat Charter<div class="tooltip">A cruise in which only the boat is purchased, but no crew is provided.</div></div>
+<div class="pill">BARS<div class="tooltip">Business Analyst Refund Spreadsheet</div></div>
+<div class="pill">BB<div class="tooltip">Better Bill</div></div>
+<div class="pill">BBB<div class="tooltip">Better Business Bureau</div></div>
+<div class="pill">BC<div class="tooltip">British Columbia</div></div>
+<div class="pill">BC,EC,FC<div class="tooltip">Business class, Economy class, First class</div></div>
+<div class="pill">BCC<div class="tooltip">Blind Carbon Copy</div></div>
+<div class="pill">BCC (Medical)<div class="tooltip">Basal Cell Carcinoma</div></div>
+<div class="pill">BCOB<div class="tooltip">Backwards Coordination of Benefits</div></div>
+<div class="pill">BCPTN<div class="tooltip">British Columbia Patient Transfer Network</div></div>
+<div class="pill">BCS<div class="tooltip">BCS Insurance Company</div></div>
+<div class="pill">BD<div class="tooltip">Business Days</div></div>
+<div class="pill">BD<div class="tooltip">Baggage Delay</div></div>
+<div class="pill">BDM<div class="tooltip">Business Development Manager</div></div>
+<div class="pill">BEN<div class="tooltip">Benefits</div></div>
+<div class="pill">Benign<div class="tooltip">Not cancerous</div></div>
+<div class="pill">BEP<div class="tooltip">Benign Enlarged Prostate</div></div>
+<div class="pill">BIBA<div class="tooltip">British Insurance Brokers Association</div></div>
+<div class="pill">BIC<div class="tooltip">Bank Identifier Code</div></div>
+<div class="pill">BIN<div class="tooltip">Bank Identification Number</div></div>
+<div class="pill">BIN (US)<div class="tooltip">Bank Identification Number</div></div>
+<div class="pill">Biopsy<div class="tooltip">A small sample of tissue that’s taken for testing</div></div>
+<div class="pill">BLND<div class="tooltip">Customer is visually impaired</div></div>
+<div class="pill">BLS<div class="tooltip">Basic Life Support</div></div>
+<div class="pill">BLW<div class="tooltip">Business Liability Waiver</div></div>
+<div class="pill">BMI<div class="tooltip">Body mass index, a measure of body fat based on height and weight</div></div>
+<div class="pill">BMO<div class="tooltip">Bank of Montreal</div></div>
+<div class="pill">BN<div class="tooltip">Breaking News</div></div>
+<div class="pill">BOA<div class="tooltip">Bank of America</div></div>
+<div class="pill">BOM<div class="tooltip">By own means</div></div>
+<div class="pill">BOS<div class="tooltip">Bank of Scotland</div></div>
+<div class="pill">BOUE<div class="tooltip">Breakdown Of Unused Expenses</div></div>
+<div class="pill">BP<div class="tooltip">Blood Pressure</div></div>
+<div class="pill">BP (UK)<div class="tooltip">Blood Pressure</div></div>
+<div class="pill">BPE<div class="tooltip">Benign Prostatic Enlargement</div></div>
+<div class="pill">BSO<div class="tooltip">Border Services Officer</div></div>
+<div class="pill">BTD<div class="tooltip">Bill to Date</div></div>
+<div class="pill">BTM<div class="tooltip">Bankcard Technical Medical</div></div>
+<div class="pill">BU<div class="tooltip">Business Unit. Allianz offices that operate in other markets/countries.</div></div>
+<div class="pill">BU (AU)<div class="tooltip">Business Unit</div></div>
+<div class="pill">BU (CA)<div class="tooltip">Business Unit</div></div>
+<div class="pill">BUEQ<div class="tooltip">Business Equipment</div></div>
+<div class="pill">BUS LTR<div class="tooltip">Business Letter</div></div>
+
+</div>
+</div>
+
+<!-- ================== C ================== -->
+<div id="C" class="glossary-section">
+<div class="glossary-letter">C</div>
+<div class="pill-container">
+
+<div class="pill">C/B<div class="tooltip">Call back</div></div>
+<div class="pill">C/C<div class="tooltip">Call customer / Courtesy call</div></div>
+<div class="pill">c/f<div class="tooltip">Consent Form</div></div>
+<div class="pill">CA<div class="tooltip">Canada</div></div>
+<div class="pill">CAA<div class="tooltip">Capital Air Ambulance</div></div>
+<div class="pill">CAD<div class="tooltip">Canadian dollars</div></div>
+<div class="pill">CAD (CA)<div class="tooltip">Customer Alert Database</div></div>
+
+</div>
+</div>
+
+</body>
+</html>
